@@ -1,0 +1,107 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Users\\User\\Desktop\\Project\\HospitalProject\\HospitalManagementSln\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{20EAD2A2-44C7-4F64-BF66-75A2CA02CEE7}|HospitalManagement\\HospitalManagement.csproj|d:\\users\\user\\desktop\\project\\hospitalproject\\hospitalmanagementsln\\hospitalmanagement\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20EAD2A2-44C7-4F64-BF66-75A2CA02CEE7}|HospitalManagement\\HospitalManagement.csproj|solutionrelative:hospitalmanagement\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20EAD2A2-44C7-4F64-BF66-75A2CA02CEE7}|HospitalManagement\\HospitalManagement.csproj|D:\\Users\\User\\Desktop\\Project\\HospitalProject\\HospitalManagementSln\\hospitalmanagement\\dashboradform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{20EAD2A2-44C7-4F64-BF66-75A2CA02CEE7}|HospitalManagement\\HospitalManagement.csproj|solutionrelative:hospitalmanagement\\dashboradform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20EAD2A2-44C7-4F64-BF66-75A2CA02CEE7}|HospitalManagement\\HospitalManagement.csproj|D:\\Users\\User\\Desktop\\Project\\HospitalProject\\HospitalManagementSln\\hospitalmanagement\\dashboradform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20EAD2A2-44C7-4F64-BF66-75A2CA02CEE7}|HospitalManagement\\HospitalManagement.csproj|solutionrelative:hospitalmanagement\\dashboradform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20EAD2A2-44C7-4F64-BF66-75A2CA02CEE7}|HospitalManagement\\HospitalManagement.csproj|D:\\Users\\User\\Desktop\\Project\\HospitalProject\\HospitalManagementSln\\hospitalmanagement\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{20EAD2A2-44C7-4F64-BF66-75A2CA02CEE7}|HospitalManagement\\HospitalManagement.csproj|solutionrelative:hospitalmanagement\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20EAD2A2-44C7-4F64-BF66-75A2CA02CEE7}|HospitalManagement\\HospitalManagement.csproj|D:\\Users\\User\\Desktop\\Project\\HospitalProject\\HospitalManagementSln\\hospitalmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20EAD2A2-44C7-4F64-BF66-75A2CA02CEE7}|HospitalManagement\\HospitalManagement.csproj|solutionrelative:hospitalmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "dashboradForm.cs",
+              "DocumentMoniker": "D:\\Users\\User\\Desktop\\Project\\HospitalProject\\HospitalManagementSln\\HospitalManagement\\dashboradForm.cs",
+              "RelativeDocumentMoniker": "HospitalManagement\\dashboradForm.cs",
+              "ToolTip": "D:\\Users\\User\\Desktop\\Project\\HospitalProject\\HospitalManagementSln\\HospitalManagement\\dashboradForm.cs",
+              "RelativeToolTip": "HospitalManagement\\dashboradForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T10:15:07.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "dashboradForm.cs [Design]",
+              "DocumentMoniker": "D:\\Users\\User\\Desktop\\Project\\HospitalProject\\HospitalManagementSln\\HospitalManagement\\dashboradForm.cs",
+              "RelativeDocumentMoniker": "HospitalManagement\\dashboradForm.cs",
+              "ToolTip": "D:\\Users\\User\\Desktop\\Project\\HospitalProject\\HospitalManagementSln\\HospitalManagement\\dashboradForm.cs [Design]",
+              "RelativeToolTip": "HospitalManagement\\dashboradForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T10:15:02.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "login.cs",
+              "DocumentMoniker": "D:\\Users\\User\\Desktop\\Project\\HospitalProject\\HospitalManagementSln\\HospitalManagement\\login.cs",
+              "RelativeDocumentMoniker": "HospitalManagement\\login.cs",
+              "ToolTip": "D:\\Users\\User\\Desktop\\Project\\HospitalProject\\HospitalManagementSln\\HospitalManagement\\login.cs",
+              "RelativeToolTip": "HospitalManagement\\login.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T19:48:54.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "login.cs [Design]",
+              "DocumentMoniker": "D:\\Users\\User\\Desktop\\Project\\HospitalProject\\HospitalManagementSln\\HospitalManagement\\login.cs",
+              "RelativeDocumentMoniker": "HospitalManagement\\login.cs",
+              "ToolTip": "D:\\Users\\User\\Desktop\\Project\\HospitalProject\\HospitalManagementSln\\HospitalManagement\\login.cs [Design]",
+              "RelativeToolTip": "HospitalManagement\\login.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T19:48:26.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Users\\User\\Desktop\\Project\\HospitalProject\\HospitalManagementSln\\HospitalManagement\\Program.cs",
+              "RelativeDocumentMoniker": "HospitalManagement\\Program.cs",
+              "ToolTip": "D:\\Users\\User\\Desktop\\Project\\HospitalProject\\HospitalManagementSln\\HospitalManagement\\Program.cs",
+              "RelativeToolTip": "HospitalManagement\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAEBRwAYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T19:43:26.448Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

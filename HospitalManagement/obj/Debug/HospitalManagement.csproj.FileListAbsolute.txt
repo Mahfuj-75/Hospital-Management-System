@@ -1,0 +1,12 @@
+D:\Users\User\Desktop\Project\HospitalProject\HospitalManagementSln\HospitalManagement\bin\Debug\HospitalManagement.exe.config
+D:\Users\User\Desktop\Project\HospitalProject\HospitalManagementSln\HospitalManagement\bin\Debug\HospitalManagement.exe
+D:\Users\User\Desktop\Project\HospitalProject\HospitalManagementSln\HospitalManagement\bin\Debug\HospitalManagement.pdb
+D:\Users\User\Desktop\Project\HospitalProject\HospitalManagementSln\HospitalManagement\obj\Debug\HospitalManagement.csproj.AssemblyReference.cache
+D:\Users\User\Desktop\Project\HospitalProject\HospitalManagementSln\HospitalManagement\obj\Debug\HospitalManagement.login.resources
+D:\Users\User\Desktop\Project\HospitalProject\HospitalManagementSln\HospitalManagement\obj\Debug\HospitalManagement.csproj.GenerateResource.cache
+D:\Users\User\Desktop\Project\HospitalProject\HospitalManagementSln\HospitalManagement\obj\Debug\HospitalManagement.csproj.CoreCompileInputs.cache
+D:\Users\User\Desktop\Project\HospitalProject\HospitalManagementSln\HospitalManagement\obj\Debug\HospitalManagement.exe
+D:\Users\User\Desktop\Project\HospitalProject\HospitalManagementSln\HospitalManagement\obj\Debug\HospitalManagement.pdb
+D:\Users\User\Desktop\Project\HospitalProject\HospitalManagementSln\HospitalManagement\obj\Debug\HospitalManagement.exe.config
+D:\Users\User\Desktop\Project\HospitalProject\HospitalManagementSln\HospitalManagement\obj\Debug\HospitalManagement.Properties.Resources.resources
+D:\Users\User\Desktop\Project\HospitalProject\HospitalManagementSln\HospitalManagement\obj\Debug\HospitalManagement.dashboradForm.resources
